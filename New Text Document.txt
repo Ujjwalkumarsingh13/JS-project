@@ -1,0 +1,7 @@
+Tech Stack: HTML, CSS, JavaScript, GSAP, Locomotive Scroll
+
+Description:
+
+Developed a smooth-scrolling, animation-rich personal portfolio
+website featuring mouse-based image rotation and page transition 
+effects using GSAP and Locomotive Scroll. Focused on user experience and responsive layout.

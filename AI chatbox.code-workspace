@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../AI chatbox"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "JS Project"
+	}
+}
